@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Turn-Based Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="game-container">
+            <div class="players-section">
+                <h2>Player</h2>
+                <div id="player-display" class="character-display"></div>
+            </div>
+            
+            <div class="vs">VS</div>
+            
+            <div class="enemies-section">
+                <h2>Enemies</h2>
+                <div id="enemies-display" class="enemies-display"></div>
+            </div>
+        </div>
+        
+        <div class="log-section">
+            <h3>Battle Log</h3>
+            <div id="battle-log" class="battle-log"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="spawn-enemy-btn">Spawn Enemy</button>
+            <button id="start-btn">Start Game</button>
+            <button id="pause-btn">Pause</button>
+            <button id="reset-btn">Reset</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
